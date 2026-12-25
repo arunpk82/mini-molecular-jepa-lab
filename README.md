@@ -55,3 +55,6 @@ Windows PowerShell: create the venv with py -3.12 -m venv .venv; use .venv\Scrip
 
 ### What counts as a meaningful outcome
 A completed run with all baseline scores, reproducible code and assumptions is useful even if the JEPA-style method loses. No claim of superiority, novelty, medical utility, or readiness without independently replicated improvements on additional chemically diverse datasets and validation with domain experts.
+
+## License
+Original code and documentation in this repository are provided under the [MIT License](LICENSE). The external ESOL dataset, third-party software and models are not licensed by this repository; see [data provenance](THIRD_PARTY_DATA.md) before use or redistribution.
