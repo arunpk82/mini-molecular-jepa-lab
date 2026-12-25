@@ -1,0 +1,1 @@
+Verified 50/50 held-out RMSE values independently from per-molecule predictions and 10/10 means from per-seed values. 3 unit tests passed. Dataset and split verified in tests. No test selection or further tuning performed after results.

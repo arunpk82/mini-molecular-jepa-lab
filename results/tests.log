@@ -1,0 +1,8 @@
+test_backprop (test_experiment.TestExperiment.test_backprop) ... ok
+test_dataset (test_experiment.TestExperiment.test_dataset) ... ok
+test_pretrain_smoke (test_experiment.TestExperiment.test_pretrain_smoke) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 11.868s
+
+OK

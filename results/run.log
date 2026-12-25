@@ -1,0 +1,27 @@
+Splits 893 111 113
+Pretrain 13 18.07 {'epoch': 100, 'latent_mse': 0.058942906824605804, 'variance_hinge': 8.60191711191354e-05, 'embedding_mean_std': 0.6561472415924072, 'effective_rank': 2.6453073024749756}
+Labels 13 0.25 223
+Labels 13 1.0 893
+Pretrain 29 14.65 {'epoch': 100, 'latent_mse': 0.05351180503410952, 'variance_hinge': 0.0, 'embedding_mean_std': 0.6117252707481384, 'effective_rank': 2.8790056705474854}
+Labels 29 0.25 223
+Labels 29 1.0 893
+Pretrain 47 7.6 {'epoch': 100, 'latent_mse': 0.05359391335930143, 'variance_hinge': 0.0, 'embedding_mean_std': 0.6330123543739319, 'effective_rank': 2.396267890930176}
+Labels 47 0.25 223
+Labels 47 1.0 893
+Pretrain 71 4.72 {'epoch': 100, 'latent_mse': 0.0711962625916515, 'variance_hinge': 0.0, 'embedding_mean_std': 0.6828146576881409, 'effective_rank': 3.023414373397827}
+Labels 71 0.25 223
+Labels 71 1.0 893
+Pretrain 89 10.09 {'epoch': 100, 'latent_mse': 0.06012357372258391, 'variance_hinge': 5.772452485481543e-05, 'embedding_mean_std': 0.6080812811851501, 'effective_rank': 2.984469413757324}
+Labels 89 0.25 223
+Labels 89 1.0 893
+                     method  label_fraction  mean_seed_rmse  sd_seed_rmse  mean_seed_mae  mean_fit_predict_s  mean_pretrain_s  ensemble_rmse  coverage  interval_width  half_width  spread_error_spearman  least_variable_80pct_rmse
+           Descriptor ridge            0.25        1.522839  3.558064e-02       1.162396            0.008319           0.0000       1.510785  0.743363        3.081246    1.540623               0.291293                   1.333608
+           Descriptor ridge            1.00        1.547247  1.174950e-15       1.161214            0.008147           0.0000       1.547247  0.743363        3.090673    1.545337                    NaN                   1.461132
+Fingerprint + descriptor RF            0.25        1.131594  4.859465e-02       0.861795            2.773003           0.0000       1.108374  0.796460        2.901919    1.450960               0.167435                   1.018054
+Fingerprint + descriptor RF            1.00        1.025689  1.232539e-02       0.779252           10.212121           0.0000       1.023739  0.823009        2.826814    1.413407              -0.015711                   1.010932
+        JEPA frozen + ridge            0.25        2.353836  5.188689e-02       1.831989            0.069260          11.0266       2.331036  0.787611        6.075554    3.037777              -0.306749                   2.474435
+        JEPA frozen + ridge            1.00        2.354529  5.174036e-02       1.837539            0.006537          11.0266       2.323085  0.787611        6.270413    3.135207              -0.129142                   2.430206
+      Random frozen + ridge            0.25        2.211849  7.092691e-02       1.734094            0.016855           0.0000       1.933374  0.787611        5.047374    2.523687              -0.134282                   1.881620
+      Random frozen + ridge            1.00        2.129303  1.238434e-01       1.669711            0.010799           0.0000       1.863648  0.823009        4.894807    2.447403              -0.093187                   1.705807
+    Supervised same encoder            0.25        2.372870  9.753013e-02       1.885077            2.015579           0.0000       1.946355  0.867257        6.367661    3.183831              -0.151008                   1.973079
+    Supervised same encoder            1.00        1.638959  6.665696e-02       1.331228            6.504851           0.0000       1.589681  0.920354        5.983232    2.991616               0.097952                   1.560336

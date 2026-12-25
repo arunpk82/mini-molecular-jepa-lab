@@ -1,0 +1,14 @@
+.venv/
+.deps/
+__pycache__/
+*.pyc
+data/
+results/splits.csv
+results/predictions.csv
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.pkl
+*.joblib
+.env
