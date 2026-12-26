@@ -1,6 +1,8 @@
 # Can masked molecular representations help with small-label prediction?
 
-**Mini molecular JEPA study — preliminary, December 2026.**
+**Original E0 mini molecular JEPA study — preliminary, December 2026.**
+
+This is the historical E0 research brief. The follow-up E1 comparison with pretrained Mol-JEPA and MoLFormer is available in [E1-PRETRAINED-COMPARISON.md](E1-PRETRAINED-COMPARISON.md). The findings and limitations below refer to E0 only.
 
 **Problem.** Measuring drug-relevant chemical properties is a laboratory activity; a model that learns transferable structure representations from unlabeled molecules could reduce the number of labels needed. A harder question is whether the model recognizes unfamiliar chemistry where its estimates are unreliable.
 
