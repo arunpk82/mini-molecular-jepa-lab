@@ -1,6 +1,23 @@
 # Mini Molecular JEPA Lab — ESOL proof of concept
 
-## What the pilot found
+## Latest result — E1 pretrained checkpoint comparison (26 Dec 2026)
+
+We extended the original teaching experiment by evaluating released frozen molecular representations on the **same 113 held-out molecules**, with all training labels.
+
+| Model | Test RMSE (log mol/L) ↓ |
+|---|---:|
+| Original small JEPA-style model (E0, five-seed mean) | 2.355 |
+| Pretrained graph-only Mol-JEPA + ridge | 1.276 |
+| Pretrained SMILES MoLFormer + ridge | 1.154 |
+| Fingerprint + descriptor random forest (seed 13) | **1.021** |
+
+The pretrained Mol-JEPA configuration has approximately **46% lower RMSE** than the original teaching model, but the random forest still wins. Both pretrained encoders processed all 1,117 molecules without failed or truncated inputs. This compares complete configurations, not an isolated architecture or training-method effect. Pretraining dataset overlap remains unresolved, and these are solubility proxy results, not drug discovery validation.
+
+**[Read the E1 experimental protocol, metrics, checkpoint provenance and limitations →](E1-PRETRAINED-COMPARISON.md)**
+
+The public E1 update contains aggregate results and methodology; the runnable code below reproduces the original E0 pilot, not the E1 checkpoint comparison.
+
+## Original E0 pilot results
 On one scaffold-disjoint ESOL split (893 training, 111 calibration, 113 test; 1,117 unique molecules), five seeds produced the following test RMSE in log mol/L (mean ± seed SD, lower is better):
 
 | Model | 25% labels | 100% labels |
@@ -38,9 +55,9 @@ Measured aqueous solubility (log mol/L) is a general chemical property relevant 
 
 ### Molecular JEPA research references
 - Iyer & Sabar, M-JEPA: https://arxiv.org/abs/2610.25163 and https://doi.org/10.1021/acs.jcim.6c00828. Uses connected-subgraph masking and an EMA teacher; reports ESOL proxy screening under a different protocol and Tox21 evaluation. Their numbers are not comparable to this experiment.
-- Rottach et al. Mol-JEPA: https://arxiv.org/abs/2608.22642 and https://github.com/Boehringer-Ingelheim/mol-jepa. Multimodal chemical/biochemical latent prediction. Its training dataset is reported as 313 GB uncompressed; pretrained checkpoint comparison is deliberately deferred, not claimed. Any comparison would require checking test overlap and relevant rights.
+- Rottach et al. Mol-JEPA: https://arxiv.org/abs/2608.22642 and https://github.com/Boehringer-Ingelheim/mol-jepa. Multimodal chemical/biochemical latent prediction. Its training dataset is reported as 313 GB uncompressed; the E1 graph-only checkpoint comparison is documented separately above. Pretraining overlap and redistribution rights remain unresolved.
 
-### Run
+### Run the original E0 pilot
 Python 3.12; CPU only. Dependencies are pinned in requirements.txt; internet required once for setup/dataset. No API keys.
 ```bash
 python -m venv .venv
